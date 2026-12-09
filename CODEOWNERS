@@ -1,0 +1,11 @@
+# Written by `kit init`. These files can sign and publish bundles (they hold the pipeline), so only the platform owners
+# may change them: turn on "Require review from Code Owners" in the branch protection of the default branch.
+/CODEOWNERS @saurabh-agarwal-rbrk
+/pipeline.yaml @saurabh-agarwal-rbrk
+/.github/workflows/ @saurabh-agarwal-rbrk
+/keys/ @saurabh-agarwal-rbrk
+/iam/ @saurabh-agarwal-rbrk
+/scripts/ @saurabh-agarwal-rbrk
+/env-lists/ @saurabh-agarwal-rbrk
+/hooks/ @saurabh-agarwal-rbrk
+/deployments/ @saurabh-agarwal-rbrk

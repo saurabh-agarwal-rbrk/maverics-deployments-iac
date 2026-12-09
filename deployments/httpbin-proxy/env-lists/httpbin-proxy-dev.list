@@ -1,0 +1,5 @@
+# Names (never values) of the env vars and secrets that exist in the httpbin-proxy-dev environment, one per line: env:NAME or secret:NAME.
+# The pipeline refuses to deploy when the config uses a name that is not listed here. Do not type them: read them from the cluster,
+# read-only and names only, then copy the file here:
+#     kit discover --out discovery --namespace <namespace> --env-map <namespace>=httpbin-proxy-dev
+#     cp discovery/env_lists/httpbin-proxy-dev.list deployments/httpbin-proxy/env-lists/httpbin-proxy-dev.list

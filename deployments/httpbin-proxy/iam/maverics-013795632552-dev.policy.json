@@ -1,0 +1,33 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListSoThatAMissingObjectIsNotFoundInsteadOfDenied",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::maverics-013795632552-dev"
+    },
+    {
+      "Sid": "ReadAndWriteTheBundleReleasesHistoryAndStaging",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject"
+      ],
+      "Resource": [
+        "arn:aws:s3:::maverics-013795632552-dev/httpbin-proxy-dev/*",
+        "arn:aws:s3:::maverics-013795632552-dev/releases/httpbin-proxy-dev/*",
+        "arn:aws:s3:::maverics-013795632552-dev/history/httpbin-proxy-dev/*",
+        "arn:aws:s3:::maverics-013795632552-dev/staging/httpbin-proxy-dev/*"
+      ]
+    },
+    {
+      "Sid": "RemoveTheKitDoctorProbe",
+      "Effect": "Allow",
+      "Action": "s3:DeleteObject",
+      "Resource": [
+        "arn:aws:s3:::maverics-013795632552-dev/httpbin-proxy-dev/.kit-doctor-probe"
+      ]
+    }
+  ]
+}

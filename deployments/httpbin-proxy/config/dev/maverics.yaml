@@ -1,0 +1,29 @@
+# Maverics config for deployment httpbin-proxy, environment dev.
+# Converted by hand from a Console bundle: same keys, the Console-only headers-metadata dropped.
+version: '3'
+apps:
+- name: httpbin_logout_simpleproxyapp
+  type: proxy
+  upstream: https://httpbin.org
+  routePatterns:
+  - app.sonarsystems.com
+  logout:
+    logoutURL: https://app.sonarsystems.com/mav_app_logout
+  policies:
+  - location: "/"
+    authentication:
+      isAuthenticatedSE:
+        id: 7b01e385-02b3-4a49-8f86-8591f2a2a033
+        name: AlwaysAuthenticated
+        file: "./service-extensions/7b01e385-02b3-4a49-8f86-8591f2a2a033/7b01e385-02b3-4a49-8f86-8591f2a2a033.go"
+        funcName: IsAuthenticated
+      authenticateSE:
+        id: 7b01e385-02b3-4a49-8f86-8591f2a2a033
+        name: AlwaysAuthenticated
+        file: "./service-extensions/7b01e385-02b3-4a49-8f86-8591f2a2a033/7b01e385-02b3-4a49-8f86-8591f2a2a033.go"
+        funcName: Authenticate
+    authorization:
+      allowAll: true
+    headers:
+    - name: SM_USER
+      value: SAURABH

@@ -1,0 +1,2 @@
+# Append these lines to the root CODEOWNERS (a pull request the pipeline owners review): they cover the keys, IAM files and settings of the deployment httpbin-proxy.
+/deployments/httpbin-proxy/ @saurabh-agarwal-rbrk

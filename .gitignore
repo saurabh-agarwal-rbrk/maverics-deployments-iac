@@ -1,0 +1,4 @@
+# Private signing keys never go into git (kit keygen writes both files into keys/; commit only the .pub.pem)
+*.key.pem
+keys/*.key
+.kit-out/

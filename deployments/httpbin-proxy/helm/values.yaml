@@ -1,0 +1,6 @@
+# deployments/httpbin-proxy/helm/values.yaml: YOUR extra Helm values for the strata-io/orchestrator chart of this deployment
+# (resources, nodeSelector, tolerations, ingress, replicaCount, ...). `kit install` passes this file to Helm first and then its own
+# generated values (image, bundle location, public key, environment variables, Secrets, probes) from pipeline.yaml, so what the kit
+# generates always wins: change those in pipeline.yaml (target: and install:), not here.
+# The values apply to every environment of this deployment. Leave the file as it is when you have nothing to add.
+{}
